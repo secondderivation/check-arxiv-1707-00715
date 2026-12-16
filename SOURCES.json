@@ -1,0 +1,58 @@
+{
+  "paper": "1707.00715v2",
+  "doi": "10.1051/0004-6361/201731501",
+  "checked": "2026-12-14",
+  "paper_files": {
+    "paper": "https://arxiv.org/abs/1707.00715v2",
+    "pdf_sha256": "45ad6ebb8fb5ae0f91547cb143bc1d2d3e6b9b3400364aa4be69ff48ce0806e8",
+    "source_url": "https://arxiv.org/e-print/1707.00715v2",
+    "source_sha256": "4dcb15daf7b29ef6b04811ea09b32af172a5de1bc2f7fdf22b1ed8d631c9e087"
+  },
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "048a7aab3830ced3d3bd7a8c803302eab5e6be2f",
+      "sha256": "d2db828de7a4a5124f99fe2b7c2d623d1c339ded98d418525f5f38abc46484ca",
+      "date": "2026-12-15T09:06:33+00:00"
+    },
+    {
+      "file": "conventions.json",
+      "revision": "048a7aab3830ced3d3bd7a8c803302eab5e6be2f",
+      "sha256": "a0d5286c04a24489ad0bed814d3acf484e727d4cc4de6bb59c6be367cc035224",
+      "date": "2026-12-15T09:06:33+00:00"
+    }
+  ],
+  "summary_sources": [
+    {
+      "file": "paper_values.json",
+      "revision": "048a7aab3830ced3d3bd7a8c803302eab5e6be2f",
+      "sha256": "3a828cf63905c68b6afecc40a728f6b9c4478641f8a2c0190b86e4091906305f",
+      "date": "2026-12-15T09:06:33+00:00"
+    },
+    {
+      "file": "REPORT-V6.md",
+      "revision": "ecb3ee44a1632f3efd9085bbe37f4157cece55cc",
+      "sha256": "ac8e6242e2bf6e511c5d908b4f9e0c58cdccda0938f0d76d4f38ae76d3015342",
+      "date": "2026-12-15T15:12:00+00:00"
+    },
+    {
+      "file": "REVIEW.md",
+      "revision": "e66d925deeeaf778db2a3eb7058b67abd7ea881e",
+      "sha256": "e2124b8f29d5ef631db2eb874e99258e1ada1b370b08e2d9fbfcd00829901bc7",
+      "date": "2026-12-15T23:32:21+01:00"
+    },
+    {
+      "file": "c4.json",
+      "revision": "1c585a51050ee157bf4001845519ebbdacefb682",
+      "sha256": "2466ecebb9640a713e66da69cd78146ce95c74caf2cd593aa35ffbe6921601a6",
+      "date": "2026-12-15T10:00:19+00:00"
+    },
+    {
+      "file": "c3.json",
+      "revision": "1c585a51050ee157bf4001845519ebbdacefb682",
+      "sha256": "bc9ab4d51b76930d10327e73defc53f0a51c34e94026224577ee7974913146b8",
+      "date": "2026-12-15T10:00:19+00:00"
+    }
+  ],
+  "values_sha256": "a7e8eb6fe4416964b675ec18b55d07db7d579a43a451bf72ab0b791e656ceb18"
+}

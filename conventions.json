@@ -1,0 +1,34 @@
+{
+ "_about": "Convention sheet for arXiv:1707.00715v2, committed at V1 before any computation. Paper equations and numbers are in paper_values.json.",
+ "magnitudes": "m_J in Tables 1-2 is the corrected peak J magnitude used directly (MW A_J and K_J columns are informational). Calibrators: M_J,i = m_J,i - mu_Ceph,i; sigma_M,i^2 = sigma_fit^2 + sigma_Ceph^2 (+ sigma_int^2 in the fit), from the unrounded table components.",
+ "hubble_flow_terms": "sigma_z,mag = (5/ln10) sigma_z / z; sigma_pec,mag = (5/ln10) sigma_pec / (c z), sigma_pec = 150 km/s, c = 299792.458 km/s; sigma_m^2 = sigma_fit^2 + sigma_z,mag^2 + sigma_pec,mag^2 (+ sigma_int^2 in the fit). z = z_CMB (Table 2 column 3) except in the flow-corrected row (column 5); sigma_z is column 4 in both.",
+ "intercept": "x_k = -5 a_J,k = m_J,k - 5 log10(c z_k f(z_k)), f(z) = 1 + (1 - q0) z / 2 - (1 - q0 - 3 q0^2 + j0) z^2 / 6, q0 = -0.55, j0 = 1. A = -5 a_J (sample intercept). H0 = 10^((M_J - A + 25) / 5).",
+ "posterior": "Joint model of Eqs. 7-11: calibrators M_J,i ~ N(M_J, sigma_M,i^2 + s^2), Hubble flow x_k ~ N(A, sigma_m,k^2 + s^2), s = sigma_int shared. Priors: uniform in H0 > 0 and M_J, p(s) = 1/s. In (M_J, A) the uniform H0 prior is the Jacobian factor H0 = exp(k (M_J - A + 25)), k = ln10/5. For fixed s, M_J and A are independent Gaussians (mean shifted by +k v_M and -k v_A); the s marginal weight is computed in closed form. s grid: 2000 nodes uniform in ln s from s_lo to 1.0 mag (trapezoid). Quantiles 16/50/84 of M_J, A, log10 H0 (Gaussian mixtures) by bisection to 1e-10; s quantiles by linear interpolation of the grid CDF. Readings P1 s_lo = 1e-3 mag, P2 s_lo = 1e-5 mag (the 1/s prior is improper at s -> 0). No random numbers.",
+ "statistics_readings": "sigma_calib and sigma_Hflow (std of M_J,i or of residuals x_k - mean): U0 unweighted mean, ddof 0; U1 unweighted mean, ddof 1; W0 inverse-variance weighted mean (formal errors, no sigma_int), ddof 0; W1 weighted mean, ddof 1. chi^2 about the weighted mean with formal errors, dof N - 1. Weighted mean error 1/sqrt(sum w).",
+ "ebv_difference": "mean E(B-V)_host of the 27 fiducial Hubble-flow SNe minus mean of the 9 calibrators; error readings E1 sqrt(s_h^2/N_h + s_c^2/N_c) with ddof 1, E2 the same with ddof 0. H0 percentage = 100 (10^(0.2 x 0.8 x dE) - 1), with the reading L (linear 100 x 0.2 ln10 x 0.8 x dE) also reported.",
+ "z_med": "median of z_CMB over the 27 fiducial Hubble-flow SNe (reading Z30 over all 30 also reported).",
+ "samples": {
+  "_rule": "Hubble-flow cuts apply to the 27 fiducial SNe (fast decliners, footnote a, removed) unless stated; calibrators are all 9 unless stated. Cut values are inclusive as printed. z cuts use z_CMB (reading ZF with z_flow counts reported only). Morphology code from Table 3.",
+  "1": "Fiducial",
+  "2": "Flow-corrected redshifts: z_flow in x_k and sigma mags",
+  "3": "Hubble flow E(B-V)_host <= 0.3",
+  "4": "Hubble flow code >= 2",
+  "5": "Hubble flow MW A_J <= 0.3",
+  "6": "Hubble flow rows 3 + 4 + 5 together",
+  "7": "z >= 0.02", "8": "z >= 0.03", "9": "0.01 <= z <= 0.05", "10": "0.02 <= z <= 0.05",
+  "11": "Strictest overlap (footnote a): both samples E(B-V)_host <= 0.3, code >= 2, 1.0 <= dm15(B) <= 1.2, MW A_J <= 0.15",
+  "12": "Including fast decliners: all 30 Hubble-flow SNe",
+  "13": "Hubble flow survey contains CSP (CSP+CfA counted in both)",
+  "14": "Hubble flow survey contains CfA",
+  "15": "row 13 plus calibrators whose photometry reference contains CSP",
+  "16": "row 14 plus calibrators whose photometry reference contains CfA",
+  "17": "Cardona2017 Cepheid distances: inputs not tabulated; not computed (only the printed 1.4 % arithmetic is checked)"
+ },
+ "tolerances": {
+  "median": {"H0": [0.10, 0.30], "M_J": [0.003, 0.008], "minus5aJ": [0.003, 0.008], "sigma_int": [0.003, 0.008]},
+  "width": "plus and minus errors: match if |diff| <= max(0.10 x printed, abs) with abs 0.10 (H0) or 0.003 (mag); band if <= max(0.25 x printed, 2 x abs)",
+  "_rule": "first number = match, second = band. A row is reproduced if every compared quantity is a match and the counts agree, reproduced_within_band if all are within band, otherwise not_reproduced. A row whose P1 and P2 verdicts differ is prior-boundary dependent and is reported under both."
+ },
+ "rounding": "decimal half-up to the printed decimals; approximate text values (about, roughly, approximately) compared after rounding to the printed digits.",
+ "out_of_scope": "Two-scatter model (Sect. 4.2), sigma_pec = 0 / 250 variants, Cardona2017 posterior, the light-curve fits, MCMC re-run with emcee."
+}

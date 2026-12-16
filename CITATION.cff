@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1707.00715v2"
+version: 0.1.0-rc1
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1707-00715
+references:
+  - type: article
+    title: "Measuring the Hubble constant with Type Ia supernovae as near-infrared standard candles"
+    authors:
+      - name: "S. Dhawan"
+      - name: "S. W. Jha"
+      - name: "B. Leibundgut"
+    doi: 10.1051/0004-6361/201731501
+    url: https://arxiv.org/abs/1707.00715v2
